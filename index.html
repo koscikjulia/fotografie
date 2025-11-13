@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<HTML lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <title>Fotografia</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <section>
+    <header>
+<h1>Fotografia artystyczna</h1>
+    </header>
+    <body>
+        <div class="obrazy">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+<img src="10.jpg" alt="obrazy do sprzedaży">
+        </div>
+        <main>
+<div id="left">
+    <h3>Zamówienie</h3>
+    <label>Wybierz obraz: <input type="file" id="obraz" accept=".jpg,.jpeg"></label><br>
+<label>Liczba kopii: <input type="number" id="kopie" min="1" value="1"></label><br>
+<label><input type="radio" name="papier" value="blyszczacy" checked>Papier błyszczący</label>
+<label><input type="radio" name="papier" value="matowy">Papier matowy</label><br>
+<button id="dodaj">Dodaj do koszyka</button>
+<div id="koszyk">
+</div>
+<script>
+document.getElementById("dodaj").onclick = function() {
+  let plik = document.getElementById("obraz").files[0];
+  if (!plik) { alert("Wybierz plik!"); return; }
+  </script>
+
+<nav>
+<ul>
+  <li><a href="regulamin.html">Regulamin</a></li>
+  <li><a href="uslugi.html">Usługi</a></li>
+  <li><a href="https://pixabay.com">Zdjęcia</a></li>
+</ul>
+</nav>
+<div id="right">
+    <h3>Koszyk</h3>
+    </div>
+        </main>
+    </body>
+    <footer>Autor strony: Julia Kościk</footer>
+    </section>
+</HTML>
